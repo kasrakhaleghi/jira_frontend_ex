@@ -1,5 +1,5 @@
 import { LandingHeader } from "./components/LandingHeader";
-// import { HeroSection } from "./components/HeroSection";
+import { HeroSection } from "./components/HeroSection";
 // import { FeaturesSection } from "./components/FeaturesSection";
 // import { BenefitsSection } from "./components/BenefitsSection";
 // import { CTASection } from "./components/CTASection";
@@ -9,9 +9,9 @@ export function LandingPage() {
     <main className="min-h-screen bg-white">
       <LandingHeader />
 
-      {/* <HeroSection />
+      <HeroSection />
 
-      <FeaturesSection />
+      {/* <FeaturesSection />
 
       <BenefitsSection />
 
